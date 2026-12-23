@@ -1,0 +1,5 @@
+# Local databases and Python artefacts - regenerate, don't commit
+*.db
+__pycache__/
+*.pyc
+.DS_Store
