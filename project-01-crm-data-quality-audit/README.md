@@ -29,25 +29,26 @@ See `data/DATA_DICTIONARY.md` for field definitions. “Today” for ageing chec
 
 | Check | Records affected |
 |---|---:|
-| Duplicate accounts | 18 |
-| Contacts with missing or invalid email | 38 |
-| Orphan contacts (no matching account) | 24 |
-| Open opportunities with no owner | 28 |
-| Overdue open opportunities | 30 |
-| Opportunities with missing, zero or negative amount | 22 |
-| Stage / probability mismatches | 50 |
+| Duplicate account domains | 18 |
+| Orphan contacts (no matching account) | 38 |
+| Ownerless open opportunities | 24 |
+| Overdue open opportunities | 28 |
+| Bad amounts (missing, zero or negative) | 30 |
+| Stage / probability mismatches | 22 |
+| Stale open opportunities (not updated in 90+ days) | 50 |
 | Accounts missing industry or country | 34 |
-| Stale open opportunities (not updated in 90+ days) | 36 |
+| Invalid or missing contact emails | 36 |
+| Inconsistent country variants | Finland, FINLAND, FI, finland; Sweden, Sverige; Germany, DE; Netherlands, Holland; Estonia |
 
-Stage/probability mismatches are the largest issue (50 records), followed by contact email problems (38) and stale open opportunities (36). Ownership and hygiene gaps — 28 unowned and 30 overdue open opportunities — mean the forecast cannot be trusted without clean-up first. Full detail is in [`reports/audit-report.md`](reports/audit-report.md).
+Stale open opportunities are the largest issue (50 records), followed by orphan contacts (38), invalid or missing emails (36) and accounts missing industry or country (34). Ownership and hygiene gaps — 24 ownerless and 28 overdue open opportunities — mean the forecast cannot be trusted without clean-up first. Full detail is in [`reports/audit-report.md`](reports/audit-report.md).
 
 ## Recommendations
 
-1. **Fix stage/probability rules at entry** (50 mismatches) — validation or automation so probability follows stage; owner: CRM Admin; effort: low.
-2. **Assign owners and review overdue deals** (28 unowned, 30 overdue) — weekly pipeline hygiene review; owner: Sales Ops; effort: low.
-3. **Clean contact emails and orphan contacts** (38 and 24 records) — verify, re-link or archive; owner: RevOps / CRM Admin; effort: medium.
-4. **Deduplicate accounts and complete industry/country** (18 duplicates, 34 incomplete) — merge rules plus required fields; owner: CRM Admin; effort: medium.
-5. **Close or refresh stale opportunities and fix amounts** (36 stale, 22 bad amounts) — ageing alerts and amount validation; owner: Sales Ops; effort: low.
+1. **Close or refresh stale opportunities** (50 stale) — ageing alerts and a weekly pipeline hygiene review; owner: Sales Ops; effort: low.
+2. **Clean orphan contacts and contact emails** (38 orphan, 36 invalid/missing emails) — verify, re-link or archive; owner: RevOps / CRM Admin; effort: medium.
+3. **Assign owners and review overdue deals** (24 ownerless, 28 overdue) — owner: Sales Ops; effort: low.
+4. **Fix bad amounts and stage/probability rules at entry** (30 bad amounts, 22 mismatches) — validation or automation so probability follows stage; owner: CRM Admin; effort: low.
+5. **Deduplicate account domains and complete industry/country** (18 duplicate domains, 34 incomplete) — merge rules, required fields and a standard country list to replace variants such as FINLAND, FI, finland, Sverige, DE and Holland; owner: CRM Admin; effort: medium.
 
 ## Limitations
 
