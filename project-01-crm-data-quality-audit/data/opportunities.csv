@@ -1,0 +1,481 @@
+opportunity_id,account_id,opportunity_name,stage,probability,amount_eur,close_date,owner,created_date,last_activity_date
+OPP-0001,ACC-0075,Cobalt Orbit Partners - Renewal,Proposal,50,-25000,2027-06-09,owner_b,2026-10-31,2026-11-21
+OPP-0002,ACC-0217,Glacier Solace Works - New Business,Closed Lost,0,90000,2026-10-06,owner_c,2026-05-03,2026-11-09
+OPP-0003,ACC-0091,Keto Ironwood HQ - Expansion,Qualification,25,1200,2027-02-01,owner_d,2026-11-02,2026-11-30
+OPP-0004,ACC-D010,Meadow Glacier Systems. - New Business,Closed Won,100,25000,2026-06-29,owner_e,2026-02-23,2026-11-20
+OPP-0005,ACC-D015,DRIFT HARBOR WORKS - Renewal,Prospecting,10,1200,2027-01-30,owner_c,2026-11-07,2026-11-23
+OPP-0006,ACC-0078,Glacier Pinecrest Oy - Pilot,Prospecting,10,48000,2027-01-27,owner_b,2026-12-10,2026-10-30
+OPP-0007,ACC-0005,Summit Harvest Labs - Renewal,Negotiation,75,0,2027-04-17,owner_a,2026-12-18,2026-09-10
+OPP-0008,ACC-0078,Glacier Pinecrest Oy - Expansion,Closed Lost,0,1200,2026-11-28,owner_e,2026-09-18,2026-10-26
+OPP-0009,ACC-0172,Halcyon Glacier Group - Expansion,Proposal,50,1200,2027-01-20,owner_c,2026-08-24,2026-06-20
+OPP-0010,ACC-0018,Harvest Drift Labs - New Business,Prospecting,10,90000,2027-05-25,owner_b,2026-10-24,2026-11-20
+OPP-0011,ACC-0055,Harbor Harvest HQ - Pilot,Closed Won,100,90000,2026-08-23,owner_b,2026-07-07,2026-11-16
+OPP-0012,ACC-0214,Cobalt Solace HQ - Expansion,Proposal,50,12000,2027-04-15,owner_d,2026-11-04,2026-12-09
+OPP-0013,ACC-0093,Glacier Summit Works - Pilot,Closed Lost,0,6000,2026-08-02,owner_c,2026-06-14,2026-12-18
+OPP-0014,ACC-0073,Harbor Solace HQ - New Business,Negotiation,75,25000,2027-03-17,owner_d,2026-10-27,2026-10-31
+OPP-0015,ACC-0095,Northbeam Birch Works - Pilot,Qualification,25,-1200,2027-06-18,owner_d,2026-11-05,2026-12-17
+OPP-0016,ACC-D017,NORTHBEAM BIRCH SYSTEMS - Pilot,Qualification,25,1200,2027-03-31,owner_b,2026-11-04,2026-12-02
+OPP-0017,ACC-0183,Solace Keto HQ - Renewal,Closed Won,100,25000,2026-10-14,owner_d,2026-05-26,2026-11-02
+OPP-0018,ACC-0155,Lumen Ember Labs - Expansion,Negotiation,75,12000,2027-05-07,owner_d,2026-12-16,2026-11-04
+OPP-0019,ACC-0189,Harbor Drift Oy - New Business,Prospecting,10,90000,2027-01-14,owner_b,2026-11-10,2026-12-22
+OPP-0020,ACC-0193,Keto Fjord Works - Pilot,Closed Won,100,90000,2026-08-18,owner_c,2026-03-26,2026-12-11
+OPP-0021,ACC-0067,Lumen Glacier Partners - Pilot,Closed Won,100,6000,2026-08-06,owner_a,2026-06-17,2026-10-24
+OPP-0022,ACC-0116,Atlas Fjord Systems - Expansion,Proposal,50,90000,2027-04-03,owner_a,2026-11-09,2026-12-21
+OPP-0023,ACC-0035,Summit Ember Systems - Pilot,Proposal,50,48000,2027-04-06,owner_e,2026-11-20,2026-12-16
+OPP-0024,ACC-0015,Fjord Fjord HQ - Expansion,Negotiation,5,6000,2027-05-03,owner_e,2026-11-30,2026-11-29
+OPP-0025,ACC-0208,Harbor Orbit Systems - Pilot,Closed Lost,0,25000,2026-12-16,owner_c,2026-11-02,2026-11-13
+OPP-0026,ACC-0089,Atlas Harbor Systems - Renewal,Proposal,50,-12000,2027-03-27,owner_b,2026-12-01,2026-08-23
+OPP-0027,ACC-0044,Ironwood Meadow Partners - New Business,Prospecting,10,25000,2027-03-21,owner_d,2026-11-28,2026-07-01
+OPP-0028,ACC-0147,Ironwood Halcyon Oy - Renewal,Negotiation,75,6000,2027-05-23,owner_a,2026-11-13,2026-07-23
+OPP-0029,ACC-0077,Fjord Cobalt Systems - Expansion,Proposal,100,12000,2027-02-17,owner_a,2026-11-07,2026-10-30
+OPP-0030,ACC-0217,Glacier Solace Works - Pilot,Closed Won,100,1200,2026-07-24,owner_e,2026-03-17,2026-12-19
+OPP-0031,ACC-0089,Atlas Harbor Systems - Pilot,Prospecting,10,48000,2027-03-15,owner_d,2026-10-06,2026-12-04
+OPP-0032,ACC-D006,Lumen Harbor Group. - Pilot,Prospecting,10,48000,2027-05-09,owner_d,2026-11-19,2026-11-17
+OPP-0033,ACC-0052,Glacier Keto Group - Expansion,Proposal,50,12000,2027-02-03,owner_c,2026-10-01,2026-11-06
+OPP-0034,ACC-0211,Harvest Solace Works - Renewal,Proposal,50,48000,2027-02-07,owner_b,2026-09-22,2026-11-15
+OPP-0035,ACC-0144,Drift Summit Partners - New Business,Negotiation,75,12000,2026-11-17,owner_b,2026-06-26,2026-12-11
+OPP-0036,ACC-0006,Birch Halcyon HQ - New Business,Prospecting,10,90000,2027-01-18,owner_a,2026-09-19,2026-12-04
+OPP-0037,ACC-0186,Lumen Keto Partners - Renewal,Qualification,25,3500,2027-01-25,owner_a,2026-08-31,2026-11-21
+OPP-0038,ACC-0024,Orbit Lumen Works - Pilot,Qualification,25,25000,2027-01-28,owner_c,2026-11-14,2026-12-03
+OPP-0039,ACC-0028,Fjord Birch Oy - Pilot,Qualification,25,3500,2027-03-08,,2026-10-18,2026-12-07
+OPP-0040,ACC-0064,Solace Summit Labs - New Business,Proposal,50,,2026-10-06,owner_c,2026-07-17,2026-11-08
+OPP-0041,ACC-0142,Keto Meadow Group - Renewal,Negotiation,100,6000,2027-06-09,owner_a,2026-12-17,2026-11-30
+OPP-0042,ACC-0211,Harvest Solace Works - New Business,Qualification,25,6000,2027-02-19,owner_d,2026-10-28,2026-12-13
+OPP-0043,ACC-0021,Drift Vertex Partners - New Business,Negotiation,75,12000,2027-04-12,owner_d,2026-11-26,2026-12-02
+OPP-0044,ACC-0155,Lumen Ember Labs - New Business,Closed Lost,0,90000,2026-08-04,owner_a,2026-05-29,2026-11-24
+OPP-0045,ACC-0114,Lumen Summit Systems - Renewal,Closed Lost,0,3500,2026-12-22,owner_c,2026-11-11,2026-11-13
+OPP-0046,ACC-0041,Vertex Fjord Oy - Expansion,Qualification,25,25000,2027-06-12,owner_e,2026-12-11,2026-10-30
+OPP-0047,ACC-0176,Solace Solace Oy - Pilot,Closed Won,100,90000,2026-09-30,owner_a,2026-06-08,2026-12-11
+OPP-0048,ACC-0101,Vertex Harvest Labs - Pilot,Negotiation,75,90000,2027-05-23,owner_a,2026-12-06,2026-10-24
+OPP-0049,ACC-0180,Lumen Meadow Labs - New Business,Qualification,25,1200,2027-04-09,owner_c,2026-11-06,2026-11-15
+OPP-0050,ACC-0198,Harvest Glacier Labs - Pilot,Negotiation,75,90000,2027-06-18,owner_b,2026-12-14,2026-12-09
+OPP-0051,ACC-0111,Northbeam Atlas Group - Renewal,Qualification,25,25000,2027-02-21,owner_b,2026-11-13,2026-12-05
+OPP-0052,ACC-0116,Atlas Fjord Systems - Expansion,Qualification,25,6000,2027-05-26,,2026-11-07,2026-11-24
+OPP-0053,ACC-0109,Keto Cobalt Works - New Business,Closed Lost,0,25000,2026-10-18,owner_a,2026-07-05,2026-07-14
+OPP-0054,ACC-0061,Harbor Cobalt Labs - Pilot,Negotiation,75,,2027-06-01,owner_e,2026-11-27,2026-11-02
+OPP-0055,ACC-0172,Halcyon Glacier Group - New Business,Proposal,50,3500,2027-05-20,owner_c,2026-11-07,2026-09-01
+OPP-0056,ACC-0136,Fjord Drift Systems - Pilot,Negotiation,75,3500,2027-03-04,owner_b,2026-10-26,2026-09-18
+OPP-0057,ACC-D005,ATLAS HALCYON WORKS - Pilot,Proposal,50,25000,2027-03-05,owner_b,2026-12-10,2026-11-26
+OPP-0058,ACC-0039,Orbit Glacier Partners - New Business,Prospecting,10,3500,2027-02-12,owner_b,2026-10-02,2026-08-21
+OPP-0059,ACC-0182,Northbeam Birch Systems - New Business,Closed Won,100,12000,2026-08-27,owner_b,2026-05-10,2026-10-30
+OPP-0060,ACC-0053,Fjord Solace Labs - New Business,Proposal,50,3500,2027-02-09,owner_c,2026-09-08,2026-11-01
+OPP-0061,ACC-0147,Ironwood Halcyon Oy - Renewal,Qualification,25,12000,2026-09-26,owner_a,2026-08-10,2026-11-22
+OPP-0062,ACC-0083,Drift Keto Labs - Pilot,Qualification,5,1200,2027-01-17,owner_d,2026-10-06,2026-11-08
+OPP-0063,ACC-0188,Northbeam Orbit Group - Renewal,Closed Won,100,3500,2026-10-29,owner_c,2026-09-25,2026-11-02
+OPP-0064,ACC-0019,Lumen Keto Systems - Expansion,Closed Won,100,25000,2026-09-16,owner_b,2026-05-17,2026-08-22
+OPP-0065,ACC-0006,Birch Halcyon HQ - Renewal,Qualification,25,3500,2027-04-06,owner_b,2026-11-30,2026-12-05
+OPP-0066,ACC-0171,Drift Keto HQ - Pilot,Prospecting,10,90000,2027-04-01,owner_d,2026-11-13,2026-11-22
+OPP-0067,ACC-0048,Orbit Drift Oy - Pilot,Negotiation,75,48000,2027-04-16,owner_c,2026-11-12,2026-07-20
+OPP-0068,ACC-0166,Glacier Summit Partners - Renewal,Closed Won,100,1200,2026-10-09,owner_d,2026-08-12,2026-12-18
+OPP-0069,ACC-0176,Solace Solace Oy - Pilot,Proposal,50,90000,2026-12-17,,2026-11-03,2026-12-05
+OPP-0070,ACC-0170,Keto Harvest HQ - New Business,Closed Lost,0,25000,2026-10-19,owner_a,2026-08-31,2026-11-16
+OPP-0071,ACC-0170,Keto Harvest HQ - Pilot,Negotiation,75,3500,2027-02-12,owner_a,2026-11-17,2026-12-21
+OPP-0072,ACC-D016,Meadow Solace Group. - New Business,Qualification,5,3500,2027-02-13,owner_c,2026-11-11,2026-07-08
+OPP-0073,ACC-0123,Harbor Harbor Works - Pilot,Negotiation,75,48000,2027-04-10,owner_e,2026-12-17,2026-11-06
+OPP-0074,ACC-0033,Atlas Meadow Partners - Pilot,Qualification,25,1200,2027-02-14,owner_b,2026-09-10,2026-09-21
+OPP-0075,ACC-0023,Keto Harvest Systems - Pilot,Proposal,50,90000,2027-04-25,owner_a,2026-12-06,2026-07-31
+OPP-0076,ACC-D001,BIRCH GLACIER WORKS - Pilot,Negotiation,75,25000,2026-10-03,,2026-05-10,2026-11-17
+OPP-0077,ACC-0149,Atlas Drift Works - Pilot,Closed Won,100,48000,2026-08-03,owner_d,2026-03-12,2026-12-21
+OPP-0078,ACC-0152,Vertex Fjord Labs - Expansion,Closed Lost,0,25000,2026-07-02,owner_d,2026-05-28,2026-10-29
+OPP-0079,ACC-0005,Summit Harvest Labs - Pilot,Negotiation,75,25000,2027-03-18,owner_d,2026-11-07,2026-12-06
+OPP-0080,ACC-0042,Vertex Orbit Systems - Pilot,Proposal,50,48000,2027-02-15,owner_b,2026-10-27,2026-11-25
+OPP-0081,ACC-0076,Glacier Halcyon Systems - Pilot,Closed Lost,0,48000,2026-09-14,owner_c,2026-07-15,2026-10-31
+OPP-0082,ACC-0054,Lumen Atlas Group - Pilot,Proposal,50,48000,2027-01-19,owner_b,2026-10-14,2026-12-15
+OPP-0083,ACC-0054,Lumen Atlas Group - Expansion,Closed Won,100,1200,2026-12-18,owner_c,2026-10-15,2026-12-07
+OPP-0084,ACC-D001,BIRCH GLACIER WORKS - Expansion,Closed Won,100,1200,2026-12-06,owner_e,2026-10-17,2026-12-16
+OPP-0085,ACC-0058,Birch Meadow Partners - New Business,Negotiation,75,6000,2027-03-25,owner_a,2026-10-24,2026-11-04
+OPP-0086,ACC-0113,Atlas Ironwood Oy - New Business,Negotiation,75,90000,2027-01-25,owner_e,2026-11-12,2026-11-03
+OPP-0087,ACC-0031,Glacier Fjord Systems - Renewal,Qualification,25,6000,2027-02-06,owner_d,2026-10-24,2026-11-08
+OPP-0088,ACC-0036,Summit Meadow Systems - New Business,Prospecting,10,90000,2027-02-17,owner_a,2026-11-21,2026-11-27
+OPP-0089,ACC-0184,Summit Ironwood Labs - Pilot,Negotiation,75,6000,2027-06-07,owner_e,2026-10-29,2026-12-14
+OPP-0090,ACC-0133,Drift Summit Works - New Business,Closed Lost,0,6000,2026-12-15,owner_a,2026-11-04,2026-11-04
+OPP-0091,ACC-0081,Glacier Drift Group - Pilot,Negotiation,90,90000,2027-02-08,owner_a,2026-10-09,2026-11-28
+OPP-0092,ACC-0175,Vertex Vertex Partners - New Business,Closed Lost,0,25000,2026-10-06,owner_c,2026-07-07,2026-12-03
+OPP-0093,ACC-0136,Fjord Drift Systems - Pilot,Closed Won,100,3500,2026-06-26,owner_b,2026-03-10,2026-11-12
+OPP-0094,ACC-0208,Harbor Orbit Systems - Renewal,Closed Lost,0,12000,2026-11-02,owner_a,2026-07-06,2026-12-18
+OPP-0095,ACC-0185,Glacier Vertex Partners - New Business,Closed Lost,0,3500,2026-08-11,owner_b,2026-03-14,2026-12-05
+OPP-0096,ACC-0080,Pinecrest Meadow Partners - Renewal,Closed Won,100,6000,2026-07-13,owner_e,2026-04-23,2026-12-22
+OPP-0097,ACC-0199,Drift Solace HQ - New Business,Proposal,50,48000,2027-04-15,owner_a,2026-12-02,2026-12-16
+OPP-0098,ACC-0147,Ironwood Halcyon Oy - Expansion,Closed Lost,0,1200,2026-08-28,owner_e,2026-05-11,2026-12-08
+OPP-0099,ACC-0073,Harbor Solace HQ - Expansion,Closed Lost,0,90000,2026-07-29,owner_d,2026-06-13,2026-11-08
+OPP-0100,ACC-0133,Drift Summit Works - Pilot,Closed Won,100,3500,2026-09-21,owner_d,2026-08-12,2026-12-14
+OPP-0101,ACC-0016,Summit Halcyon Works - Renewal,Negotiation,75,3500,2027-04-28,owner_c,2026-11-12,2026-12-19
+OPP-0102,ACC-0109,Keto Cobalt Works - New Business,Negotiation,75,48000,2027-05-02,owner_b,2026-11-23,2026-11-27
+OPP-0103,ACC-0122,Drift Halcyon HQ - New Business,Prospecting,10,48000,2027-02-06,owner_a,2026-09-06,2026-11-30
+OPP-0104,ACC-0031,Glacier Fjord Systems - Renewal,Proposal,90,6000,2027-04-02,owner_a,2026-12-11,2026-11-22
+OPP-0105,ACC-0210,Birch Glacier Works - New Business,Closed Lost,0,12000,2026-12-22,owner_a,2026-08-18,2026-08-10
+OPP-0106,ACC-0147,Ironwood Halcyon Oy - Pilot,Proposal,50,25000,2027-04-22,owner_d,2026-11-10,2026-11-03
+OPP-0107,ACC-0115,Keto Northbeam Labs - Pilot,Qualification,25,90000,2027-03-21,owner_e,2026-11-11,2026-07-06
+OPP-0108,ACC-0023,Keto Harvest Systems - New Business,Qualification,25,48000,2027-01-03,owner_c,2026-08-03,2026-11-03
+OPP-0109,ACC-0193,Keto Fjord Works - Pilot,Negotiation,75,25000,2027-01-01,owner_b,2026-11-01,2026-07-17
+OPP-0110,ACC-0137,Solace Cobalt Oy - Renewal,Closed Won,100,6000,2026-09-11,owner_a,2026-05-03,2026-11-22
+OPP-0111,ACC-0107,Halcyon Orbit Systems - New Business,Prospecting,10,90000,2026-12-01,owner_a,2026-10-03,2026-12-07
+OPP-0112,ACC-0105,Harbor Harbor Group - New Business,Closed Lost,0,3500,2026-12-07,owner_b,2026-11-03,2026-12-03
+OPP-0113,ACC-0100,Harbor Vertex HQ - Expansion,Prospecting,10,6000,2027-02-02,owner_c,2026-09-09,2026-12-03
+OPP-0114,ACC-0193,Keto Fjord Works - Pilot,Closed Won,100,12000,2026-11-23,owner_d,2026-10-18,2026-12-03
+OPP-0115,ACC-0008,Solace Keto Partners - Expansion,Negotiation,75,48000,2027-02-25,owner_c,2026-11-16,2026-12-22
+OPP-0116,ACC-0105,Harbor Harbor Group - Pilot,Negotiation,75,1200,2027-06-08,owner_b,2026-12-20,2026-11-03
+OPP-0117,ACC-0001,Lumen Northbeam HQ - Pilot,Negotiation,75,90000,2027-06-04,,2026-10-30,2026-12-13
+OPP-0118,ACC-0162,Drift Ember Systems - Expansion,Qualification,25,25000,2027-05-07,owner_e,2026-10-27,2026-12-13
+OPP-0119,ACC-0111,Northbeam Atlas Group - Renewal,Qualification,25,25000,2027-05-06,owner_c,2026-12-09,2026-12-03
+OPP-0120,ACC-0118,Ironwood Halcyon Partners - Pilot,Closed Won,100,6000,2026-12-18,owner_a,2026-10-26,2026-12-15
+OPP-0121,ACC-0003,Birch Northbeam Partners - Pilot,Closed Lost,0,3500,2026-09-08,owner_d,2026-04-04,2026-11-09
+OPP-0122,ACC-0202,Meadow Solace Systems - New Business,Closed Lost,0,48000,2026-12-03,owner_d,2026-08-15,2026-10-27
+OPP-0123,ACC-0097,Fjord Keto Oy - New Business,Closed Won,100,6000,2026-09-14,owner_a,2026-04-29,2026-11-04
+OPP-0124,ACC-0050,Glacier Northbeam Systems - Renewal,Negotiation,75,1200,2027-02-22,owner_c,2026-12-08,2026-11-05
+OPP-0125,ACC-0127,Fjord Meadow Oy - Renewal,Proposal,50,1200,2027-03-09,owner_e,2026-10-12,2026-11-08
+OPP-0126,ACC-0044,Ironwood Meadow Partners - Expansion,Closed Won,100,3500,2026-07-07,owner_e,2026-06-01,2026-11-10
+OPP-0127,ACC-0033,Atlas Meadow Partners - Renewal,Closed Lost,0,1200,2026-11-20,owner_b,2026-09-12,2026-11-17
+OPP-0128,ACC-0174,Glacier Orbit Systems - New Business,Prospecting,10,48000,2026-10-29,owner_e,2026-07-19,2026-12-07
+OPP-0129,ACC-0217,Glacier Solace Works - Renewal,Negotiation,75,6000,2027-01-28,owner_d,2026-09-23,2026-11-24
+OPP-0130,ACC-0115,Keto Northbeam Labs - New Business,Proposal,50,1200,2027-04-07,owner_e,2026-12-10,2026-12-18
+OPP-0131,ACC-0043,Atlas Ember Systems - Renewal,Proposal,50,6000,2027-01-13,owner_a,2026-10-21,2026-12-17
+OPP-0132,ACC-0028,Fjord Birch Oy - Pilot,Negotiation,75,0,2027-03-25,owner_c,2026-11-12,2026-11-01
+OPP-0133,ACC-0115,Keto Northbeam Labs - Pilot,Closed Won,100,1200,2026-12-01,owner_a,2026-08-23,2026-10-26
+OPP-0134,ACC-0218,Pinecrest Cobalt Systems - New Business,Closed Lost,0,1200,2026-11-20,owner_d,2026-08-15,2026-06-13
+OPP-0135,ACC-0161,Keto Cobalt Systems - Expansion,Negotiation,75,-1200,2027-01-23,owner_a,2026-11-23,2026-11-18
+OPP-0136,ACC-0099,Solace Summit Oy - Renewal,Negotiation,75,90000,2027-04-16,owner_a,2026-12-16,2026-11-14
+OPP-0137,ACC-0027,Halcyon Glacier HQ - Pilot,Prospecting,10,25000,2027-01-14,owner_b,2026-09-03,2026-10-31
+OPP-0138,ACC-0063,Vertex Vertex HQ - Expansion,Qualification,25,90000,2027-01-08,owner_e,2026-11-12,2026-08-15
+OPP-0139,ACC-0080,Pinecrest Meadow Partners - Expansion,Closed Won,100,6000,2026-10-09,owner_e,2026-09-05,2026-12-23
+OPP-0140,ACC-0130,Meadow Ironwood Labs - Expansion,Closed Won,100,90000,2026-12-09,owner_b,2026-11-02,2026-12-11
+OPP-0141,ACC-0049,Pinecrest Drift Oy - Renewal,Closed Lost,0,12000,2026-06-28,owner_e,2026-03-15,2026-11-24
+OPP-0142,ACC-0077,Fjord Cobalt Systems - Pilot,Negotiation,75,6000,2027-02-07,owner_a,2026-11-25,2026-06-14
+OPP-0143,ACC-0124,Vertex Meadow Works - Pilot,Closed Lost,0,90000,2026-09-29,owner_b,2026-07-24,2026-11-29
+OPP-0144,ACC-0002,Northbeam Harbor Labs - Renewal,Proposal,50,1200,2027-01-15,owner_a,2026-12-15,2026-11-18
+OPP-0145,ACC-0051,Halcyon Meadow Group - New Business,Qualification,90,6000,2027-02-10,owner_b,2026-10-30,2026-12-07
+OPP-0146,ACC-0174,Glacier Orbit Systems - Expansion,Qualification,25,12000,2027-06-13,owner_c,2026-11-01,2026-12-16
+OPP-0147,ACC-0160,Orbit Fjord Partners - Expansion,Negotiation,75,48000,2027-01-13,owner_b,2026-11-04,2026-09-07
+OPP-0148,ACC-0158,Ironwood Northbeam Systems - Expansion,Closed Won,100,3500,2026-08-07,owner_c,2026-07-05,2026-12-14
+OPP-0149,ACC-0204,Keto Northbeam Systems - Expansion,Proposal,50,90000,2026-10-23,owner_d,2026-05-26,2026-11-16
+OPP-0150,ACC-0193,Keto Fjord Works - Expansion,Closed Lost,0,90000,2026-08-14,owner_d,2026-05-04,2026-11-20
+OPP-0151,ACC-0096,Drift Northbeam Works - Renewal,Closed Won,100,48000,2026-08-21,owner_d,2026-04-21,2026-11-22
+OPP-0152,ACC-D016,Meadow Solace Group. - Pilot,Closed Won,100,48000,2026-12-13,owner_b,2026-09-24,2026-10-27
+OPP-0153,ACC-0056,Keto Summit Works - Expansion,Proposal,50,12000,2026-12-12,owner_c,2026-11-12,2026-10-25
+OPP-0154,ACC-0132,Vertex Summit HQ - Renewal,Closed Won,100,6000,2026-09-04,owner_d,2026-04-10,2026-11-26
+OPP-0155,ACC-0070,Halcyon Harbor HQ - Renewal,Negotiation,75,1200,2026-10-19,owner_a,2026-08-02,2026-12-07
+OPP-0156,ACC-0031,Glacier Fjord Systems - Renewal,Prospecting,10,6000,2027-01-06,owner_b,2026-10-30,2026-12-02
+OPP-0157,ACC-0155,Lumen Ember Labs - New Business,Qualification,25,90000,2027-05-16,owner_c,2026-11-11,2026-12-23
+OPP-0158,ACC-0132,Vertex Summit HQ - Pilot,Qualification,25,90000,2027-04-08,owner_b,2026-11-02,2026-11-07
+OPP-0159,ACC-0022,Cobalt Pinecrest HQ - Expansion,Proposal,50,90000,2027-02-14,owner_d,2026-11-05,2026-10-24
+OPP-0160,ACC-0003,Birch Northbeam Partners - Renewal,Negotiation,75,90000,2027-06-14,owner_b,2026-11-15,2026-12-02
+OPP-0161,ACC-0006,Birch Halcyon HQ - Pilot,Closed Won,100,90000,2026-12-14,owner_c,2026-08-19,2026-12-14
+OPP-0162,ACC-0101,Vertex Harvest Labs - New Business,Prospecting,10,25000,2027-04-05,owner_c,2026-12-20,2026-12-17
+OPP-0163,ACC-0212,Keto Lumen Systems - Pilot,Closed Lost,0,25000,2026-08-19,owner_a,2026-05-19,2026-08-29
+OPP-0164,ACC-0060,Vertex Harbor Labs - Expansion,Proposal,50,48000,2027-05-11,owner_c,2026-12-14,2026-09-16
+OPP-0165,ACC-0138,Ember Harvest Labs - Pilot,Negotiation,75,12000,2027-01-14,owner_b,2026-11-14,2026-10-27
+OPP-0166,ACC-0148,Summit Summit Systems - Expansion,Proposal,50,25000,2026-12-04,owner_d,2026-07-03,2026-11-10
+OPP-0167,ACC-D014,Glacier Solace Labs. - Renewal,Closed Won,100,12000,2026-08-27,owner_a,2026-04-13,2026-12-21
+OPP-0168,ACC-0180,Lumen Meadow Labs - Pilot,Closed Lost,0,90000,2026-10-07,owner_b,2026-07-16,2026-11-01
+OPP-0169,ACC-D011,VERTEX VERTEX PARTNERS - New Business,Closed Won,100,48000,2026-09-03,owner_b,2026-05-06,2026-10-26
+OPP-0170,ACC-0012,Birch Meadow Oy - Expansion,Qualification,25,90000,2027-02-06,owner_e,2026-09-13,2026-11-13
+OPP-0171,ACC-0196,Cobalt Fjord Partners - Renewal,Closed Won,100,1200,2026-09-19,owner_e,2026-05-18,2026-09-10
+OPP-0172,ACC-0043,Atlas Ember Systems - Pilot,Proposal,50,3500,2027-05-06,owner_a,2026-11-27,2026-09-20
+OPP-0173,ACC-0010,Summit Solace Labs - Expansion,Prospecting,10,6000,2027-01-26,owner_c,2026-09-16,2026-12-15
+OPP-0174,ACC-0121,Halcyon Harvest Partners - New Business,Proposal,50,90000,2027-02-07,owner_e,2026-11-09,2026-12-22
+OPP-0175,ACC-0070,Halcyon Harbor HQ - Pilot,Qualification,5,12000,2027-03-29,owner_a,2026-11-24,2026-11-08
+OPP-0176,ACC-0014,Northbeam Lumen Group - Expansion,Closed Won,100,1200,2026-12-10,owner_b,2026-08-17,2026-11-04
+OPP-0177,ACC-0062,Meadow Summit HQ - New Business,Qualification,25,0,2027-01-01,owner_c,2026-10-31,2026-12-23
+OPP-0178,ACC-0043,Atlas Ember Systems - Pilot,Prospecting,10,12000,2027-05-08,owner_c,2026-12-08,2026-08-13
+OPP-0179,ACC-0055,Harbor Harvest HQ - Renewal,Prospecting,10,6000,2027-03-20,,2026-11-26,2026-11-28
+OPP-0180,ACC-0018,Harvest Drift Labs - Renewal,Qualification,25,12000,2027-03-15,owner_a,2026-11-14,2026-11-22
+OPP-0181,ACC-0084,Fjord Harbor Systems - Renewal,Closed Lost,0,48000,2026-09-14,owner_b,2026-07-12,2026-11-04
+OPP-0182,ACC-0195,Summit Orbit Partners - Pilot,Closed Lost,0,6000,2026-07-05,owner_a,2026-03-10,2026-12-02
+OPP-0183,ACC-0164,Fjord Birch HQ - New Business,Closed Lost,0,3500,2026-08-16,owner_b,2026-06-26,2026-12-23
+OPP-0184,ACC-0061,Harbor Cobalt Labs - Renewal,Closed Lost,0,12000,2026-10-21,owner_b,2026-05-27,2026-12-20
+OPP-0185,ACC-0052,Glacier Keto Group - Renewal,Qualification,25,12000,2027-02-18,owner_e,2026-11-19,2026-12-08
+OPP-0186,ACC-0203,Halcyon Atlas HQ - Expansion,Negotiation,75,0,2027-03-11,owner_c,2026-11-14,2026-12-09
+OPP-0187,ACC-D004,Lumen Halcyon Oy. - Expansion,Negotiation,40,25000,2027-03-20,,2026-12-17,2026-11-13
+OPP-0188,ACC-0045,Halcyon Birch Partners - Pilot,Closed Won,100,25000,2026-10-31,owner_d,2026-07-24,2026-12-18
+OPP-0189,ACC-0185,Glacier Vertex Partners - Pilot,Qualification,25,3500,2027-04-15,owner_c,2026-11-29,2026-12-08
+OPP-0190,ACC-0102,Birch Atlas Oy - New Business,Negotiation,75,3500,2027-04-27,owner_e,2026-11-25,2026-11-21
+OPP-0191,ACC-0219,Cobalt Northbeam Systems - Pilot,Prospecting,10,90000,2027-03-14,owner_e,2026-10-22,2026-12-14
+OPP-0192,ACC-0086,Lumen Halcyon Labs - Pilot,Qualification,25,48000,2027-04-27,,2026-11-27,2026-10-26
+OPP-0193,ACC-0191,Cobalt Halcyon HQ - Expansion,Proposal,50,12000,2026-12-07,owner_a,2026-07-29,2026-11-16
+OPP-0194,ACC-0198,Harvest Glacier Labs - New Business,Closed Lost,0,6000,2026-08-14,owner_c,2026-04-18,2026-11-13
+OPP-0195,ACC-0109,Keto Cobalt Works - New Business,Closed Lost,0,3500,2026-10-21,owner_c,2026-08-25,2026-10-26
+OPP-0196,ACC-0155,Lumen Ember Labs - Pilot,Negotiation,75,,2027-02-03,owner_e,2026-10-05,2026-11-15
+OPP-0197,ACC-0151,Glacier Glacier Group - Pilot,Prospecting,10,25000,2027-02-14,owner_d,2026-11-06,2026-12-13
+OPP-0198,ACC-0106,Ember Cobalt Systems - Expansion,Closed Lost,0,90000,2026-11-30,owner_c,2026-09-03,2026-07-12
+OPP-0199,ACC-0054,Lumen Atlas Group - New Business,Closed Lost,0,12000,2026-06-27,owner_d,2026-05-14,2026-12-13
+OPP-0200,ACC-0199,Drift Solace HQ - Expansion,Closed Lost,0,12000,2026-08-10,owner_d,2026-06-06,2026-12-05
+OPP-0201,ACC-0048,Orbit Drift Oy - Pilot,Closed Lost,0,3500,2026-11-02,owner_a,2026-08-20,2026-11-21
+OPP-0202,ACC-0052,Glacier Keto Group - New Business,Prospecting,10,48000,2027-02-12,owner_c,2026-12-12,2026-12-11
+OPP-0203,ACC-0076,Glacier Halcyon Systems - New Business,Prospecting,10,12000,2027-01-28,owner_a,2026-11-01,2026-12-02
+OPP-0204,ACC-0002,Northbeam Harbor Labs - Pilot,Closed Lost,0,25000,2026-12-12,owner_a,2026-07-12,2026-07-19
+OPP-0205,ACC-0069,Atlas Solace Labs - Renewal,Negotiation,75,12000,2027-03-24,owner_c,2026-11-22,2026-12-02
+OPP-0206,ACC-0157,Harvest Keto Partners - New Business,Prospecting,10,6000,2027-03-22,owner_d,2026-10-28,2026-12-23
+OPP-0207,ACC-0136,Fjord Drift Systems - Renewal,Proposal,50,,2027-03-01,owner_d,2026-11-12,2026-11-14
+OPP-0208,ACC-0093,Glacier Summit Works - Pilot,Prospecting,10,90000,2027-03-21,owner_e,2026-11-06,2026-12-09
+OPP-0209,ACC-0099,Solace Summit Oy - New Business,Proposal,100,25000,2027-02-15,owner_e,2026-10-30,2026-10-29
+OPP-0210,ACC-0173,Cobalt Vertex HQ - Pilot,Closed Won,100,90000,2026-08-25,owner_a,2026-03-20,2026-11-25
+OPP-0211,ACC-0063,Vertex Vertex HQ - Expansion,Qualification,25,3500,2026-11-11,owner_d,2026-08-18,2026-12-17
+OPP-0212,ACC-0122,Drift Halcyon HQ - New Business,Closed Lost,0,1200,2026-07-05,owner_d,2026-03-22,2026-07-17
+OPP-0213,ACC-0058,Birch Meadow Partners - Pilot,Closed Won,100,90000,2026-07-22,owner_d,2026-03-13,2026-08-11
+OPP-0214,ACC-0060,Vertex Harbor Labs - Renewal,Qualification,25,6000,2027-01-26,owner_a,2026-10-29,2026-12-16
+OPP-0215,ACC-0081,Glacier Drift Group - Expansion,Negotiation,75,25000,2026-12-28,owner_e,2026-07-28,2026-11-16
+OPP-0216,ACC-0155,Lumen Ember Labs - Renewal,Closed Won,100,3500,2026-11-25,owner_d,2026-09-29,2026-11-19
+OPP-0217,ACC-0076,Glacier Halcyon Systems - Renewal,Qualification,25,12000,2027-06-20,owner_c,2026-11-20,2026-11-15
+OPP-0218,ACC-0177,Vertex Cobalt Group - Renewal,Prospecting,10,6000,2027-05-23,owner_b,2026-10-31,2026-10-31
+OPP-0219,ACC-0184,Summit Ironwood Labs - Expansion,Qualification,25,90000,2027-02-23,owner_b,2026-11-17,2026-12-20
+OPP-0220,ACC-0101,Vertex Harvest Labs - Expansion,Proposal,50,12000,2027-06-19,owner_d,2026-11-27,2026-12-01
+OPP-0221,ACC-0025,Vertex Meadow Labs - Renewal,Qualification,25,6000,2027-05-25,owner_c,2026-12-09,2026-12-20
+OPP-0222,ACC-0056,Keto Summit Works - New Business,Closed Lost,0,3500,2026-07-09,owner_e,2026-05-13,2026-06-23
+OPP-0223,ACC-0110,Glacier Summit Oy - Pilot,Closed Lost,0,90000,2026-11-09,owner_c,2026-09-05,2026-12-17
+OPP-0224,ACC-0031,Glacier Fjord Systems - Expansion,Closed Won,100,48000,2026-09-27,owner_d,2026-08-30,2026-12-14
+OPP-0225,ACC-0062,Meadow Summit HQ - Pilot,Negotiation,75,12000,2027-03-15,owner_d,2026-11-18,2026-12-12
+OPP-0226,ACC-0162,Drift Ember Systems - New Business,Closed Lost,0,12000,2026-09-19,owner_a,2026-04-27,2026-09-09
+OPP-0227,ACC-0172,Halcyon Glacier Group - Renewal,Closed Won,100,3500,2026-12-17,owner_d,2026-11-02,2026-11-17
+OPP-0228,ACC-0152,Vertex Fjord Labs - Expansion,Qualification,25,12000,2027-04-30,owner_d,2026-10-31,2026-11-09
+OPP-0229,ACC-0180,Lumen Meadow Labs - New Business,Prospecting,10,12000,2027-05-19,owner_e,2026-11-10,2026-11-03
+OPP-0230,ACC-D010,Meadow Glacier Systems. - Expansion,Prospecting,10,,2027-05-30,owner_e,2026-11-17,2026-12-23
+OPP-0231,ACC-0066,Lumen Harbor Systems - New Business,Prospecting,10,1200,2027-01-28,owner_e,2026-08-29,2026-11-30
+OPP-0232,ACC-0201,Meadow Pinecrest Oy - Expansion,Proposal,50,48000,2027-05-13,owner_d,2026-11-10,2026-11-17
+OPP-0233,ACC-0210,Birch Glacier Works - Expansion,Prospecting,10,3500,2027-01-06,owner_b,2026-08-31,2026-12-04
+OPP-0234,ACC-0141,Halcyon Drift HQ - Expansion,Proposal,50,6000,2027-04-04,owner_d,2026-10-29,2026-12-13
+OPP-0235,ACC-0019,Lumen Keto Systems - Renewal,Closed Lost,0,48000,2026-10-15,owner_b,2026-05-18,2026-11-09
+OPP-0236,ACC-0042,Vertex Orbit Systems - New Business,Negotiation,75,90000,2027-02-05,owner_d,2026-08-29,2026-11-03
+OPP-0237,ACC-0017,Keto Solace Oy - Expansion,Proposal,50,48000,2027-01-19,owner_c,2026-09-25,2026-12-02
+OPP-0238,ACC-0201,Meadow Pinecrest Oy - Renewal,Prospecting,10,3500,2027-05-11,owner_e,2026-11-14,2026-12-04
+OPP-0239,ACC-0026,Ironwood Harvest Oy - Pilot,Prospecting,10,3500,2027-03-19,owner_b,2026-10-28,2026-11-29
+OPP-0240,ACC-0033,Atlas Meadow Partners - Renewal,Proposal,50,1200,2027-06-21,owner_b,2026-11-09,2026-12-14
+OPP-0241,ACC-0156,Vertex Glacier Group - Expansion,Negotiation,75,48000,2027-04-24,owner_d,2026-11-12,2026-12-01
+OPP-0242,ACC-0220,Vertex Drift Group - New Business,Prospecting,10,6000,2026-11-22,owner_a,2026-10-12,2026-10-30
+OPP-0243,ACC-0074,Harvest Pinecrest HQ - Expansion,Closed Won,100,12000,2026-12-20,owner_e,2026-07-31,2026-11-26
+OPP-0244,ACC-0132,Vertex Summit HQ - Expansion,Closed Lost,0,48000,2026-08-08,owner_a,2026-07-18,2026-11-28
+OPP-0245,ACC-0109,Keto Cobalt Works - New Business,Closed Lost,0,25000,2026-09-25,owner_e,2026-05-14,2026-11-06
+OPP-0246,ACC-0173,Cobalt Vertex HQ - Renewal,Closed Won,100,3500,2026-11-08,owner_b,2026-10-06,2026-06-08
+OPP-0247,ACC-0127,Fjord Meadow Oy - Pilot,Negotiation,75,3500,2027-04-02,owner_b,2026-12-06,2026-12-02
+OPP-0248,ACC-0055,Harbor Harvest HQ - Pilot,Prospecting,10,48000,2027-06-07,owner_c,2026-12-19,2026-12-10
+OPP-0249,ACC-0092,Lumen Keto Group - New Business,Prospecting,10,25000,2027-04-24,,2026-11-21,2026-12-01
+OPP-0250,ACC-0051,Halcyon Meadow Group - Renewal,Prospecting,10,25000,2026-09-29,owner_a,2026-06-25,2026-11-27
+OPP-0251,ACC-0110,Glacier Summit Oy - Expansion,Qualification,25,25000,2027-03-06,owner_d,2026-12-10,2026-07-29
+OPP-0252,ACC-0073,Harbor Solace HQ - Renewal,Prospecting,10,3500,2027-04-08,owner_a,2026-11-26,2026-12-02
+OPP-0253,ACC-0126,Pinecrest Meadow HQ - Pilot,Closed Won,100,12000,2026-07-01,owner_d,2026-05-09,2026-12-03
+OPP-0254,ACC-0028,Fjord Birch Oy - New Business,Prospecting,10,3500,2027-02-05,,2026-09-27,2026-12-23
+OPP-0255,ACC-0075,Cobalt Orbit Partners - Renewal,Proposal,50,12000,2027-01-18,owner_e,2026-10-27,2026-12-08
+OPP-0256,ACC-0211,Harvest Solace Works - Expansion,Negotiation,75,3500,2027-04-28,owner_a,2026-12-15,2026-11-02
+OPP-0257,ACC-0034,Vertex Halcyon Group - Renewal,Negotiation,100,-1200,2027-03-08,owner_b,2026-12-08,2026-10-25
+OPP-0258,ACC-0087,Pinecrest Harvest HQ - Pilot,Negotiation,75,12000,2027-01-12,owner_a,2026-10-21,2026-11-12
+OPP-0259,ACC-D010,Meadow Glacier Systems. - Expansion,Prospecting,10,3500,2027-01-07,owner_c,2026-10-15,2026-07-01
+OPP-0260,ACC-0094,Lumen Halcyon Oy - Renewal,Proposal,50,6000,2027-01-25,owner_e,2026-11-06,2026-09-22
+OPP-0261,ACC-0071,Fjord Birch Partners - Expansion,Qualification,25,,2027-04-05,owner_b,2026-11-07,2026-09-10
+OPP-0262,ACC-0115,Keto Northbeam Labs - Pilot,Prospecting,40,1200,2027-05-16,owner_d,2026-11-07,2026-12-04
+OPP-0263,ACC-0065,Drift Lumen Partners - Pilot,Closed Won,100,6000,2026-09-20,owner_a,2026-08-14,2026-11-08
+OPP-0264,ACC-0108,Harbor Pinecrest Oy - Renewal,Closed Won,100,25000,2026-12-17,owner_b,2026-11-16,2026-12-06
+OPP-0265,ACC-0016,Summit Halcyon Works - New Business,Closed Lost,0,3500,2026-09-12,owner_e,2026-07-12,2026-11-19
+OPP-0266,ACC-0193,Keto Fjord Works - Renewal,Closed Won,100,12000,2026-08-01,owner_e,2026-05-21,2026-11-28
+OPP-0267,ACC-0001,Lumen Northbeam HQ - Expansion,Qualification,25,25000,2027-02-21,owner_e,2026-11-07,2026-12-23
+OPP-0268,ACC-0069,Atlas Solace Labs - Renewal,Closed Won,100,1200,2026-11-09,owner_b,2026-10-10,2026-11-19
+OPP-0269,ACC-0038,Meadow Orbit HQ - Renewal,Proposal,50,3500,2027-03-07,owner_b,2026-11-24,2026-12-20
+OPP-0270,ACC-0181,Atlas Ironwood Partners - Renewal,Closed Won,100,6000,2026-11-18,owner_c,2026-10-15,2026-11-14
+OPP-0271,ACC-0209,Harvest Lumen Works - New Business,Prospecting,10,90000,2026-09-29,owner_b,2026-06-04,2026-12-06
+OPP-0272,ACC-0066,Lumen Harbor Systems - Expansion,Closed Lost,0,48000,2026-07-21,owner_d,2026-04-09,2026-11-01
+OPP-0273,ACC-0053,Fjord Solace Labs - Renewal,Closed Won,100,48000,2026-09-12,owner_d,2026-07-17,2026-12-09
+OPP-0274,ACC-0123,Harbor Harbor Works - New Business,Prospecting,10,12000,2027-02-12,owner_b,2026-11-05,2026-11-01
+OPP-0275,ACC-D007,GLACIER KETO GROUP - Pilot,Qualification,25,90000,2027-04-07,owner_a,2026-11-06,2026-12-11
+OPP-0276,ACC-0135,Summit Solace Oy - New Business,Qualification,25,48000,2026-12-31,,2026-11-08,2026-11-29
+OPP-0277,ACC-0198,Harvest Glacier Labs - New Business,Prospecting,10,6000,2026-12-09,owner_a,2026-09-29,2026-11-15
+OPP-0278,ACC-0123,Harbor Harbor Works - Expansion,Closed Won,100,12000,2026-11-11,owner_b,2026-10-08,2026-11-23
+OPP-0279,ACC-0178,Pinecrest Atlas Oy - Expansion,Proposal,50,48000,2027-05-16,owner_a,2026-10-25,2026-06-10
+OPP-0280,ACC-0058,Birch Meadow Partners - New Business,Prospecting,10,3500,2027-04-16,owner_c,2026-11-22,2026-12-01
+OPP-0281,ACC-0029,Ember Drift Group - Expansion,Qualification,25,1200,2027-03-10,owner_c,2026-11-25,2026-11-14
+OPP-0282,ACC-0136,Fjord Drift Systems - Pilot,Proposal,50,25000,2027-02-12,owner_c,2026-10-21,2026-12-14
+OPP-0283,ACC-0068,Harvest Pinecrest Group - Expansion,Closed Lost,0,90000,2026-12-03,owner_b,2026-08-24,2026-10-29
+OPP-0284,ACC-0100,Harbor Vertex HQ - Expansion,Negotiation,75,48000,2027-04-29,owner_e,2026-11-03,2026-12-16
+OPP-0285,ACC-0099,Solace Summit Oy - Expansion,Proposal,50,6000,2027-05-03,owner_d,2026-11-26,2026-11-09
+OPP-0286,ACC-0141,Halcyon Drift HQ - Expansion,Negotiation,75,25000,2027-05-13,owner_b,2026-12-07,2026-11-19
+OPP-0287,ACC-0093,Glacier Summit Works - Expansion,Prospecting,10,3500,2026-11-08,owner_b,2026-08-05,2026-11-23
+OPP-0288,ACC-0037,Vertex Summit Systems - Expansion,Closed Won,100,12000,2026-10-21,owner_a,2026-09-01,2026-12-09
+OPP-0289,ACC-0181,Atlas Ironwood Partners - Expansion,Qualification,25,12000,2027-01-03,,2026-12-07,2026-11-26
+OPP-0290,ACC-0094,Lumen Halcyon Oy - Renewal,Qualification,25,1200,2027-02-28,owner_d,2026-10-11,2026-07-13
+OPP-0291,ACC-0185,Glacier Vertex Partners - Expansion,Proposal,50,,2027-06-11,owner_a,2026-11-27,2026-12-05
+OPP-0292,ACC-0214,Cobalt Solace HQ - Expansion,Negotiation,75,48000,2027-04-23,owner_c,2026-12-17,2026-10-31
+OPP-0293,ACC-0134,Pinecrest Harbor Labs - New Business,Negotiation,75,3500,2027-02-20,owner_b,2026-10-04,2026-12-20
+OPP-0294,ACC-0081,Glacier Drift Group - Renewal,Closed Lost,0,48000,2026-09-10,owner_a,2026-05-05,2026-12-13
+OPP-0295,ACC-0070,Halcyon Harbor HQ - Renewal,Prospecting,5,1200,2027-01-16,,2026-11-09,2026-11-04
+OPP-0296,ACC-0052,Glacier Keto Group - New Business,Closed Lost,0,1200,2026-10-22,owner_e,2026-06-01,2026-11-17
+OPP-0297,ACC-0013,Ember Lumen Partners - Renewal,Proposal,50,1200,2027-03-17,owner_c,2026-11-08,2026-08-09
+OPP-0298,ACC-0173,Cobalt Vertex HQ - Pilot,Prospecting,10,,2027-04-11,owner_a,2026-12-04,2026-11-21
+OPP-0299,ACC-0042,Vertex Orbit Systems - Expansion,Qualification,25,48000,2027-04-25,owner_a,2026-11-20,2026-07-05
+OPP-0300,ACC-0133,Drift Summit Works - Pilot,Closed Lost,0,25000,2026-07-09,owner_c,2026-05-17,2026-11-04
+OPP-0301,ACC-0075,Cobalt Orbit Partners - Pilot,Proposal,50,25000,2027-04-17,owner_d,2026-11-01,2026-06-24
+OPP-0302,ACC-0004,Summit Summit Works - New Business,Qualification,25,90000,2027-03-17,owner_a,2026-11-16,2026-11-02
+OPP-0303,ACC-0094,Lumen Halcyon Oy - Expansion,Proposal,50,1200,2027-01-15,owner_d,2026-11-16,2026-11-04
+OPP-0304,ACC-0125,Ember Atlas Oy - Renewal,Prospecting,10,6000,2027-03-11,owner_e,2026-11-16,2026-10-30
+OPP-0305,ACC-0175,Vertex Vertex Partners - New Business,Negotiation,75,25000,2027-04-22,owner_a,2026-10-29,2026-10-28
+OPP-0306,ACC-0027,Halcyon Glacier HQ - Pilot,Proposal,50,12000,2027-02-06,owner_a,2026-09-03,2026-10-30
+OPP-0307,ACC-0210,Birch Glacier Works - Pilot,Negotiation,75,1200,2027-01-18,owner_d,2026-11-05,2026-12-17
+OPP-0308,ACC-0190,Harbor Glacier Labs - Pilot,Negotiation,75,1200,2027-03-09,owner_b,2026-10-24,2026-11-19
+OPP-0309,ACC-0207,Birch Orbit Oy - Expansion,Proposal,50,90000,2026-09-26,owner_a,2026-08-16,2026-12-10
+OPP-0310,ACC-0018,Harvest Drift Labs - New Business,Proposal,50,12000,2027-01-17,owner_d,2026-10-26,2026-11-08
+OPP-0311,ACC-D011,VERTEX VERTEX PARTNERS - Pilot,Negotiation,75,6000,2027-03-14,owner_d,2026-10-25,2026-12-01
+OPP-0312,ACC-0178,Pinecrest Atlas Oy - Expansion,Closed Won,100,12000,2026-12-20,owner_e,2026-11-06,2026-10-27
+OPP-0313,ACC-0171,Drift Keto HQ - New Business,Closed Won,100,25000,2026-11-15,owner_c,2026-09-18,2026-11-01
+OPP-0314,ACC-0118,Ironwood Halcyon Partners - Expansion,Qualification,25,12000,2027-03-19,owner_d,2026-11-04,2026-06-29
+OPP-0315,ACC-0149,Atlas Drift Works - Expansion,Prospecting,10,1200,2027-02-21,owner_d,2026-11-09,2026-12-11
+OPP-0316,ACC-0148,Summit Summit Systems - Pilot,Prospecting,10,6000,2027-03-31,owner_e,2026-11-26,2026-08-15
+OPP-0317,ACC-0091,Keto Ironwood HQ - Expansion,Closed Won,100,12000,2026-08-11,owner_a,2026-03-27,2026-12-02
+OPP-0318,ACC-0096,Drift Northbeam Works - New Business,Qualification,25,25000,2027-05-29,owner_d,2026-11-01,2026-11-26
+OPP-0319,ACC-0215,Harbor Northbeam Group - Pilot,Prospecting,10,1200,2027-06-12,owner_a,2026-11-15,2026-08-02
+OPP-0320,ACC-0207,Birch Orbit Oy - New Business,Prospecting,10,48000,2027-03-12,owner_b,2026-11-02,2026-12-10
+OPP-0321,ACC-D014,Glacier Solace Labs. - Renewal,Negotiation,75,12000,2027-06-11,,2026-10-30,2026-11-06
+OPP-0322,ACC-D012,Meadow Harbor Systems. - Renewal,Negotiation,75,48000,2027-02-27,,2026-11-14,2026-08-01
+OPP-0323,ACC-0147,Ironwood Halcyon Oy - Expansion,Negotiation,75,3500,2027-05-19,owner_e,2026-11-06,2026-12-11
+OPP-0324,ACC-0045,Halcyon Birch Partners - Pilot,Negotiation,75,6000,2027-05-09,owner_a,2026-10-30,2026-12-09
+OPP-0325,ACC-0142,Keto Meadow Group - New Business,Qualification,25,6000,2027-02-18,,2026-10-24,2026-09-20
+OPP-0326,ACC-0191,Cobalt Halcyon HQ - Expansion,Closed Lost,0,3500,2026-08-28,owner_c,2026-06-08,2026-11-04
+OPP-0327,ACC-D010,Meadow Glacier Systems. - New Business,Qualification,25,6000,2027-02-15,owner_d,2026-12-15,2026-12-08
+OPP-0328,ACC-0118,Ironwood Halcyon Partners - New Business,Closed Won,100,1200,2026-11-25,owner_b,2026-10-17,2026-08-21
+OPP-0329,ACC-0217,Glacier Solace Works - Pilot,Proposal,50,90000,2027-02-19,owner_a,2026-10-26,2026-11-22
+OPP-0330,ACC-0081,Glacier Drift Group - New Business,Closed Lost,0,12000,2026-11-11,owner_b,2026-09-22,2026-12-23
+OPP-0331,ACC-0089,Atlas Harbor Systems - Expansion,Negotiation,5,25000,2027-05-30,owner_e,2026-10-28,2026-12-13
+OPP-0332,ACC-0094,Lumen Halcyon Oy - New Business,Prospecting,10,3500,2027-01-04,owner_a,2026-09-17,2026-12-09
+OPP-0333,ACC-0142,Keto Meadow Group - Pilot,Closed Lost,0,6000,2026-08-25,owner_d,2026-06-17,2026-11-22
+OPP-0334,ACC-0045,Halcyon Birch Partners - Pilot,Qualification,25,48000,2027-03-09,owner_e,2026-10-27,2026-12-17
+OPP-0335,ACC-0115,Keto Northbeam Labs - New Business,Negotiation,75,25000,2027-03-07,owner_a,2026-10-23,2026-11-14
+OPP-0336,ACC-D008,Vertex Fjord Labs. - New Business,Prospecting,10,25000,2027-03-02,owner_e,2026-12-11,2026-12-05
+OPP-0337,ACC-0208,Harbor Orbit Systems - Renewal,Proposal,50,12000,2027-02-13,owner_b,2026-11-07,2026-12-19
+OPP-0338,ACC-0085,Glacier Keto Works - New Business,Qualification,25,12000,2027-05-22,owner_b,2026-11-07,2026-10-27
+OPP-0339,ACC-0156,Vertex Glacier Group - Renewal,Closed Lost,0,1200,2026-07-29,owner_d,2026-04-19,2026-11-27
+OPP-0340,ACC-0051,Halcyon Meadow Group - Expansion,Prospecting,10,90000,2027-05-03,owner_d,2026-12-04,2026-12-06
+OPP-0341,ACC-0005,Summit Harvest Labs - Renewal,Closed Lost,0,90000,2026-07-28,owner_d,2026-06-05,2026-10-26
+OPP-0342,ACC-0104,Keto Ember Group - Renewal,Prospecting,10,25000,2026-10-30,,2026-06-30,2026-07-03
+OPP-0343,ACC-0143,Meadow Birch Oy - New Business,Proposal,50,12000,2027-06-02,owner_d,2026-12-08,2026-08-16
+OPP-0344,ACC-0013,Ember Lumen Partners - New Business,Prospecting,10,3500,2026-11-05,owner_d,2026-10-03,2026-10-29
+OPP-0345,ACC-D007,GLACIER KETO GROUP - Expansion,Prospecting,10,1200,2027-01-09,owner_c,2026-11-15,2026-12-19
+OPP-0346,ACC-0118,Ironwood Halcyon Partners - New Business,Prospecting,10,3500,2027-03-19,owner_e,2026-10-17,2026-11-05
+OPP-0347,ACC-0062,Meadow Summit HQ - Pilot,Closed Won,100,12000,2026-07-06,owner_c,2026-04-20,2026-12-06
+OPP-0348,ACC-0068,Harvest Pinecrest Group - New Business,Proposal,100,48000,2027-01-18,owner_b,2026-11-05,2026-10-31
+OPP-0349,ACC-0172,Halcyon Glacier Group - Renewal,Qualification,25,12000,2027-04-05,owner_c,2026-11-11,2026-12-17
+OPP-0350,ACC-0040,Vertex Ember Systems - Pilot,Closed Won,100,1200,2026-11-19,owner_d,2026-06-21,2026-11-30
+OPP-0351,ACC-0200,Cobalt Birch Group - New Business,Negotiation,75,3500,2027-01-14,owner_c,2026-11-27,2026-12-13
+OPP-0352,ACC-0005,Summit Harvest Labs - Pilot,Negotiation,75,3500,2027-03-06,owner_e,2026-12-13,2026-07-01
+OPP-0353,ACC-0102,Birch Atlas Oy - Renewal,Closed Won,100,12000,2026-08-14,owner_c,2026-06-30,2026-11-25
+OPP-0354,ACC-0167,Halcyon Fjord Works - New Business,Negotiation,75,48000,2027-04-15,owner_d,2026-11-11,2026-12-11
+OPP-0355,ACC-0064,Solace Summit Labs - Pilot,Prospecting,10,3500,2026-12-10,owner_e,2026-08-12,2026-09-19
+OPP-0356,ACC-0026,Ironwood Harvest Oy - New Business,Qualification,25,48000,2027-03-06,owner_b,2026-11-20,2026-12-13
+OPP-0357,ACC-D013,HALCYON DRIFT HQ - Expansion,Closed Lost,0,25000,2026-08-22,owner_b,2026-05-14,2026-10-30
+OPP-0358,ACC-0018,Harvest Drift Labs - New Business,Qualification,25,,2027-03-23,owner_a,2026-11-09,2026-12-14
+OPP-0359,ACC-0195,Summit Orbit Partners - Renewal,Prospecting,10,25000,2027-03-28,owner_a,2026-11-19,2026-11-16
+OPP-0360,ACC-0129,Drift Vertex Labs - Renewal,Qualification,25,90000,2027-02-03,owner_c,2026-09-12,2026-12-17
+OPP-0361,ACC-0094,Lumen Halcyon Oy - New Business,Negotiation,75,1200,2027-03-28,owner_e,2026-11-09,2026-12-02
+OPP-0362,ACC-0133,Drift Summit Works - Expansion,Closed Lost,0,48000,2026-12-17,owner_b,2026-08-28,2026-08-02
+OPP-0363,ACC-0008,Solace Keto Partners - Pilot,Qualification,25,25000,2027-04-17,owner_a,2026-11-14,2026-11-06
+OPP-0364,ACC-0068,Harvest Pinecrest Group - Renewal,Closed Lost,0,6000,2026-09-29,owner_c,2026-07-23,2026-11-27
+OPP-0365,ACC-0149,Atlas Drift Works - Pilot,Closed Won,100,48000,2026-09-26,owner_d,2026-06-10,2026-12-16
+OPP-0366,ACC-0029,Ember Drift Group - Pilot,Prospecting,10,12000,2027-06-21,owner_b,2026-12-18,2026-06-28
+OPP-0367,ACC-0205,Drift Drift Oy - New Business,Proposal,50,,2027-04-23,owner_e,2026-12-06,2026-08-18
+OPP-0368,ACC-0036,Summit Meadow Systems - Pilot,Proposal,50,6000,2026-11-18,owner_e,2026-10-09,2026-11-04
+OPP-0369,ACC-0057,Halcyon Fjord Systems - Renewal,Prospecting,10,-12000,2027-03-28,owner_d,2026-12-11,2026-11-10
+OPP-0370,ACC-0145,Lumen Harbor Group - Renewal,Negotiation,75,48000,2027-03-20,owner_b,2026-11-02,2026-12-15
+OPP-0371,ACC-0047,Meadow Glacier Systems - Renewal,Negotiation,75,90000,2027-04-18,owner_d,2026-11-23,2026-07-18
+OPP-0372,ACC-0108,Harbor Pinecrest Oy - Renewal,Negotiation,75,12000,2027-01-04,owner_d,2026-11-13,2026-12-22
+OPP-0373,ACC-0140,Summit Harbor Group - Pilot,Closed Won,100,6000,2026-12-09,owner_b,2026-11-18,2026-11-28
+OPP-0374,ACC-0207,Birch Orbit Oy - Renewal,Closed Won,100,12000,2026-12-09,owner_a,2026-10-26,2026-08-20
+OPP-0375,ACC-0075,Cobalt Orbit Partners - New Business,Closed Won,100,12000,2026-06-29,owner_a,2026-04-18,2026-12-20
+OPP-0376,ACC-0037,Vertex Summit Systems - Renewal,Closed Won,100,48000,2026-08-18,owner_b,2026-05-11,2026-06-29
+OPP-0377,ACC-0002,Northbeam Harbor Labs - Pilot,Negotiation,75,-25000,2027-02-17,owner_b,2026-10-30,2026-09-23
+OPP-0378,ACC-0130,Meadow Ironwood Labs - Renewal,Negotiation,75,12000,2027-01-11,owner_d,2026-09-01,2026-12-04
+OPP-0379,ACC-0169,Ironwood Drift Group - Expansion,Closed Won,100,1200,2026-09-03,owner_b,2026-06-14,2026-09-21
+OPP-0380,ACC-0131,Pinecrest Summit HQ - Renewal,Closed Lost,0,48000,2026-08-05,owner_c,2026-06-21,2026-11-23
+OPP-0381,ACC-0127,Fjord Meadow Oy - New Business,Proposal,50,48000,2027-03-08,owner_a,2026-11-09,2026-11-09
+OPP-0382,ACC-0149,Atlas Drift Works - Pilot,Proposal,50,1200,2027-06-11,owner_e,2026-12-22,2026-11-11
+OPP-0383,ACC-0041,Vertex Fjord Oy - Renewal,Proposal,50,25000,2026-09-30,owner_e,2026-05-16,2026-10-27
+OPP-0384,ACC-0220,Vertex Drift Group - Expansion,Qualification,25,6000,2027-06-14,owner_a,2026-11-03,2026-11-28
+OPP-0385,ACC-0169,Ironwood Drift Group - Renewal,Closed Won,100,6000,2026-11-19,owner_e,2026-07-19,2026-11-16
+OPP-0386,ACC-0012,Birch Meadow Oy - Expansion,Prospecting,10,90000,2027-02-06,owner_a,2026-10-26,2026-11-11
+OPP-0387,ACC-D006,Lumen Harbor Group. - Pilot,Qualification,25,,2027-04-05,,2026-11-14,2026-11-27
+OPP-0388,ACC-0162,Drift Ember Systems - Pilot,Prospecting,10,3500,2027-03-20,owner_d,2026-11-08,2026-07-28
+OPP-0389,ACC-0074,Harvest Pinecrest HQ - New Business,Qualification,40,-3500,2026-09-28,owner_b,2026-06-08,2026-11-20
+OPP-0390,ACC-0105,Harbor Harbor Group - Pilot,Closed Won,100,25000,2026-12-04,owner_e,2026-09-27,2026-11-10
+OPP-0391,ACC-0054,Lumen Atlas Group - Expansion,Closed Won,100,90000,2026-08-23,owner_e,2026-07-17,2026-12-01
+OPP-0392,ACC-0110,Glacier Summit Oy - Renewal,Closed Lost,0,12000,2026-12-04,owner_e,2026-10-20,2026-12-15
+OPP-0393,ACC-0128,Meadow Fjord HQ - Renewal,Qualification,25,1200,2027-05-30,owner_b,2026-10-28,2026-12-22
+OPP-0394,ACC-D004,Lumen Halcyon Oy. - Pilot,Qualification,5,6000,2027-01-16,owner_e,2026-10-21,2026-12-08
+OPP-0395,ACC-0008,Solace Keto Partners - New Business,Prospecting,10,6000,2027-04-14,owner_a,2026-11-21,2026-12-02
+OPP-0396,ACC-0019,Lumen Keto Systems - Renewal,Closed Won,100,25000,2026-06-26,owner_a,2026-05-19,2026-11-02
+OPP-0397,ACC-0154,Halcyon Ember Group - Renewal,Closed Lost,0,25000,2026-12-02,owner_b,2026-11-02,2026-11-23
+OPP-0398,ACC-0010,Summit Solace Labs - New Business,Negotiation,5,25000,2027-02-23,owner_d,2026-11-18,2026-11-26
+OPP-0399,ACC-0156,Vertex Glacier Group - Pilot,Negotiation,75,48000,2027-06-21,,2026-12-14,2026-11-18
+OPP-0400,ACC-0030,Atlas Halcyon Works - New Business,Negotiation,75,0,2027-06-03,owner_c,2026-11-26,2026-11-30
+OPP-0401,ACC-0192,Keto Pinecrest Works - New Business,Closed Won,100,25000,2026-12-11,owner_b,2026-11-02,2026-12-23
+OPP-0402,ACC-0033,Atlas Meadow Partners - Pilot,Negotiation,75,3500,2027-03-10,owner_e,2026-11-10,2026-08-10
+OPP-0403,ACC-0020,Harbor Halcyon Partners - Renewal,Prospecting,10,6000,2027-05-16,owner_c,2026-10-28,2026-11-08
+OPP-0404,ACC-0168,Ember Glacier Systems - Pilot,Qualification,25,25000,2027-03-06,owner_e,2026-12-05,2026-11-19
+OPP-0405,ACC-0053,Fjord Solace Labs - Expansion,Qualification,25,90000,2027-05-10,owner_e,2026-11-11,2026-11-06
+OPP-0406,ACC-0196,Cobalt Fjord Partners - Renewal,Negotiation,75,1200,2027-01-02,owner_c,2026-09-06,2026-12-21
+OPP-0407,ACC-0005,Summit Harvest Labs - Renewal,Negotiation,75,0,2027-04-20,owner_d,2026-10-25,2026-08-28
+OPP-0408,ACC-0156,Vertex Glacier Group - Pilot,Proposal,50,90000,2027-03-05,owner_b,2026-11-01,2026-11-16
+OPP-0409,ACC-0028,Fjord Birch Oy - Pilot,Closed Won,100,12000,2026-07-02,owner_e,2026-02-24,2026-10-24
+OPP-0410,ACC-0185,Glacier Vertex Partners - Expansion,Closed Won,100,90000,2026-08-12,owner_d,2026-06-20,2026-11-29
+OPP-0411,ACC-0004,Summit Summit Works - Renewal,Proposal,90,90000,2027-06-20,owner_b,2026-11-10,2026-12-18
+OPP-0412,ACC-0065,Drift Lumen Partners - Renewal,Closed Lost,0,90000,2026-07-20,owner_e,2026-04-24,2026-08-15
+OPP-0413,ACC-0046,Solace Birch Group - New Business,Negotiation,75,12000,2027-01-01,owner_a,2026-11-22,2026-11-24
+OPP-0414,ACC-D010,Meadow Glacier Systems. - Renewal,Closed Won,100,25000,2026-10-03,owner_b,2026-07-05,2026-11-25
+OPP-0415,ACC-D003,VERTEX HARVEST LABS - Pilot,Negotiation,75,3500,2027-02-24,owner_e,2026-11-15,2026-12-14
+OPP-0416,ACC-0142,Keto Meadow Group - New Business,Closed Lost,0,3500,2026-12-07,owner_c,2026-08-19,2026-12-07
+OPP-0417,ACC-0184,Summit Ironwood Labs - Renewal,Prospecting,10,25000,2027-02-26,owner_e,2026-10-23,2026-12-19
+OPP-0418,ACC-0165,Orbit Ember Systems - Renewal,Negotiation,75,6000,2027-02-02,owner_c,2026-12-12,2026-07-08
+OPP-0419,ACC-0095,Northbeam Birch Works - Renewal,Prospecting,10,6000,2027-02-04,owner_a,2026-11-21,2026-12-22
+OPP-0420,ACC-0213,Birch Halcyon Systems - New Business,Closed Won,100,1200,2026-07-07,owner_a,2026-04-21,2026-11-29
+OPP-0421,ACC-0129,Drift Vertex Labs - New Business,Closed Won,100,48000,2026-08-04,owner_a,2026-03-17,2026-11-19
+OPP-0422,ACC-0135,Summit Solace Oy - Renewal,Closed Won,100,12000,2026-10-02,owner_e,2026-07-12,2026-10-31
+OPP-0423,ACC-0063,Vertex Vertex HQ - Renewal,Proposal,5,3500,2027-04-23,owner_b,2026-11-14,2026-12-16
+OPP-0424,ACC-0059,Meadow Atlas Systems - Expansion,Negotiation,75,90000,2027-04-14,owner_b,2026-11-02,2026-11-01
+OPP-0425,ACC-0074,Harvest Pinecrest HQ - Expansion,Proposal,50,6000,2027-01-27,owner_e,2026-09-13,2026-08-01
+OPP-0426,ACC-0043,Atlas Ember Systems - Expansion,Prospecting,10,,2027-03-05,owner_d,2026-12-14,2026-11-08
+OPP-0427,ACC-0132,Vertex Summit HQ - Expansion,Closed Won,100,12000,2026-09-05,owner_e,2026-06-02,2026-11-28
+OPP-0428,ACC-0087,Pinecrest Harvest HQ - Pilot,Proposal,50,25000,2027-06-01,owner_a,2026-12-04,2026-11-07
+OPP-0429,ACC-0194,Ember Solace Systems - Renewal,Negotiation,75,-48000,2027-01-31,owner_e,2026-09-17,2026-11-07
+OPP-0430,ACC-0083,Drift Keto Labs - Pilot,Negotiation,75,,2027-05-07,owner_a,2026-12-02,2026-12-06
+OPP-0431,ACC-0099,Solace Summit Oy - Renewal,Proposal,50,90000,2027-02-11,owner_b,2026-11-11,2026-12-21
+OPP-0432,ACC-0031,Glacier Fjord Systems - Expansion,Proposal,50,6000,2027-05-01,owner_b,2026-12-13,2026-10-28
+OPP-0433,ACC-0025,Vertex Meadow Labs - New Business,Qualification,25,25000,2027-05-07,owner_e,2026-10-30,2026-12-22
+OPP-0434,ACC-0211,Harvest Solace Works - New Business,Prospecting,10,6000,2027-02-18,owner_e,2026-11-24,2026-10-24
+OPP-0435,ACC-D008,Vertex Fjord Labs. - New Business,Negotiation,40,12000,2027-03-05,owner_c,2026-11-22,2026-09-06
+OPP-0436,ACC-0130,Meadow Ironwood Labs - Renewal,Proposal,50,6000,2027-04-23,owner_a,2026-10-30,2026-11-21
+OPP-0437,ACC-0143,Meadow Birch Oy - Expansion,Closed Lost,0,90000,2026-07-15,owner_a,2026-05-21,2026-07-04
+OPP-0438,ACC-0097,Fjord Keto Oy - New Business,Qualification,25,48000,2027-02-16,owner_d,2026-09-17,2026-12-14
+OPP-0439,ACC-0186,Lumen Keto Partners - Expansion,Closed Lost,0,3500,2026-12-22,owner_e,2026-10-18,2026-11-22
+OPP-0440,ACC-0108,Harbor Pinecrest Oy - Renewal,Closed Lost,0,6000,2026-07-18,owner_b,2026-02-25,2026-11-16
+OPP-0441,ACC-0169,Ironwood Drift Group - Renewal,Qualification,25,6000,2027-02-25,owner_d,2026-12-08,2026-11-11
+OPP-0442,ACC-0029,Ember Drift Group - Pilot,Proposal,50,12000,2027-04-21,owner_d,2026-11-03,2026-11-11
+OPP-0443,ACC-D006,Lumen Harbor Group. - Pilot,Negotiation,75,90000,2027-05-02,,2026-11-17,2026-11-10
+OPP-0444,ACC-0198,Harvest Glacier Labs - Expansion,Proposal,50,0,2027-06-18,owner_d,2026-11-12,2026-11-28
+OPP-0445,ACC-0210,Birch Glacier Works - Renewal,Prospecting,10,6000,2027-04-21,owner_b,2026-11-14,2026-11-17
+OPP-0446,ACC-0139,Ember Summit Oy - Expansion,Prospecting,10,48000,2027-01-02,owner_c,2026-09-12,2026-12-18
+OPP-0447,ACC-0051,Halcyon Meadow Group - Expansion,Qualification,25,90000,2027-05-14,owner_b,2026-12-20,2026-11-08
+OPP-0448,ACC-0217,Glacier Solace Works - Expansion,Prospecting,10,,2027-05-11,,2026-12-05,2026-08-04
+OPP-0449,ACC-0192,Keto Pinecrest Works - Pilot,Prospecting,10,90000,2026-10-19,owner_c,2026-09-24,2026-12-15
+OPP-0450,ACC-0191,Cobalt Halcyon HQ - Expansion,Closed Won,100,25000,2026-11-14,owner_d,2026-08-07,2026-07-10
+OPP-0451,ACC-0083,Drift Keto Labs - Pilot,Negotiation,75,25000,2027-01-02,owner_b,2026-11-20,2026-11-24
+OPP-0452,ACC-0105,Harbor Harbor Group - Expansion,Closed Won,100,6000,2026-08-21,owner_e,2026-04-26,2026-11-09
+OPP-0453,ACC-0128,Meadow Fjord HQ - Pilot,Closed Lost,0,12000,2026-09-18,owner_a,2026-07-03,2026-11-08
+OPP-0454,ACC-0007,Glacier Solace Labs - New Business,Negotiation,75,90000,2027-02-25,owner_e,2026-11-17,2026-11-23
+OPP-0455,ACC-0044,Ironwood Meadow Partners - Expansion,Qualification,25,90000,2027-05-02,owner_b,2026-11-03,2026-12-18
+OPP-0456,ACC-0127,Fjord Meadow Oy - Renewal,Proposal,50,12000,2027-03-17,,2026-11-04,2026-10-31
+OPP-0457,ACC-0144,Drift Summit Partners - New Business,Negotiation,75,25000,2027-05-04,owner_b,2026-11-25,2026-11-12
+OPP-0458,ACC-0180,Lumen Meadow Labs - New Business,Prospecting,10,12000,2027-01-29,owner_e,2026-09-23,2026-12-13
+OPP-0459,ACC-0044,Ironwood Meadow Partners - Pilot,Closed Lost,0,90000,2026-08-10,owner_e,2026-04-10,2026-11-06
+OPP-0460,ACC-0076,Glacier Halcyon Systems - Expansion,Prospecting,10,12000,2027-03-13,owner_c,2026-11-19,2026-10-28
+OPP-0461,ACC-0176,Solace Solace Oy - Expansion,Qualification,25,90000,2027-06-03,owner_e,2026-11-19,2026-11-30
+OPP-0462,ACC-0184,Summit Ironwood Labs - New Business,Negotiation,75,1200,2027-03-19,,2026-10-13,2026-12-14
+OPP-0463,ACC-0085,Glacier Keto Works - Expansion,Prospecting,10,1200,2027-06-05,owner_a,2026-12-04,2026-12-13
+OPP-0464,ACC-0211,Harvest Solace Works - Expansion,Negotiation,75,25000,2027-03-16,owner_d,2026-11-06,2026-11-04
+OPP-0465,ACC-0056,Keto Summit Works - Renewal,Proposal,50,3500,2027-03-05,owner_e,2026-10-15,2026-12-15
+OPP-0466,ACC-0044,Ironwood Meadow Partners - New Business,Prospecting,10,90000,2027-02-25,owner_e,2026-11-20,2026-12-18
+OPP-0467,ACC-0207,Birch Orbit Oy - Pilot,Negotiation,75,12000,2027-06-16,owner_e,2026-12-03,2026-12-04
+OPP-0468,ACC-0215,Harbor Northbeam Group - Expansion,Closed Won,100,6000,2026-08-09,owner_b,2026-05-10,2026-07-08
+OPP-0469,ACC-0037,Vertex Summit Systems - New Business,Negotiation,75,25000,2027-04-20,owner_c,2026-10-29,2026-11-03
+OPP-0470,ACC-0120,Solace Lumen Labs - Pilot,Closed Lost,0,6000,2026-09-05,owner_b,2026-05-13,2026-11-18
+OPP-0471,ACC-0192,Keto Pinecrest Works - New Business,Prospecting,10,3500,2027-04-20,owner_a,2026-12-20,2026-12-11
+OPP-0472,ACC-0166,Glacier Summit Partners - Pilot,Proposal,50,48000,2026-10-10,owner_c,2026-05-27,2026-11-09
+OPP-0473,ACC-0045,Halcyon Birch Partners - Expansion,Negotiation,75,48000,2026-12-03,,2026-10-23,2026-11-02
+OPP-0474,ACC-0214,Cobalt Solace HQ - New Business,Prospecting,10,1200,2027-04-20,owner_c,2026-10-30,2026-12-20
+OPP-0475,ACC-0173,Cobalt Vertex HQ - New Business,Proposal,50,48000,2027-02-09,owner_c,2026-12-10,2026-11-16
+OPP-0476,ACC-0212,Keto Lumen Systems - Renewal,Closed Won,100,3500,2026-10-15,owner_a,2026-08-06,2026-07-29
+OPP-0477,ACC-0130,Meadow Ironwood Labs - New Business,Negotiation,75,3500,2027-06-08,owner_a,2026-12-17,2026-10-31
+OPP-0478,ACC-0030,Atlas Halcyon Works - New Business,Prospecting,10,3500,2027-01-19,owner_a,2026-10-28,2026-11-16
+OPP-0479,ACC-0215,Harbor Northbeam Group - Renewal,Closed Lost,0,48000,2026-11-04,owner_b,2026-10-02,2026-11-06
+OPP-0480,ACC-0181,Atlas Ironwood Partners - Renewal,Proposal,50,3500,2027-03-09,owner_d,2026-11-08,2026-08-14
